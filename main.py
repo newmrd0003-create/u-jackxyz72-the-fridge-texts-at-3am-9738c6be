@@ -1,26 +1,31 @@
 #!/usr/bin/env python3
-"""The Fridge Texts at 3AM: one dry text from the fridge to its owner.
+"""A fridge, awake at 3am, sends exactly one text and goes quiet.
 
-Three beats, scored in one read: a specific object (the butter), a
-quietly tallied number that is not just the hour (four teeth marks),
-and a closing clause that bills the owner's dignity instead of
-explaining the laugh (secrets kept cold). The fridge never raises
-its voice; it just keeps the evidence chilled, and the tally exact.
+The humour sits in the bookkeeping: somebody has been auditing the
+butter, the count is oddly precise, and the sign-off offers silence
+at a price. Nothing is explained, because the appliance knows the
+owner already understands which midnight snack left the evidence.
+Cold storage, warm accusation, one line, no follow-up message.
 """
 
 import os
 from pathlib import Path
 
-LINE = (
+MESSAGE = (
     "3am. I counted four teeth marks in the butter. "
     "Don't worry, I keep secrets cold."
 )
 
 
+def destination() -> Path:
+    chosen = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
+    return Path(chosen)
+
+
 def main() -> None:
-    out = Path(os.environ.get("OUTPUT_PATH", "/output/entry.txt"))
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(LINE + "\n", encoding="utf-8")
+    target = destination()
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(MESSAGE + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
