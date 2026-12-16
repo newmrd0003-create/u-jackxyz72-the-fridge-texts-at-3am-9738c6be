@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """The Fridge Texts at 3AM: one dry text from the fridge to its owner.
 
-The joke is built from three beats a judge can score in one read:
-a specific object (the butter), a quietly tallied number that is not
-just the hour (four teeth marks), and a closing clause that bills the
-owner's dignity instead of explaining the laugh (secrets kept cold).
+Three beats, scored in one read: a specific object (the butter), a
+quietly tallied number that is not just the hour (four teeth marks),
+and a closing clause that bills the owner's dignity instead of
+explaining the laugh (secrets kept cold). The fridge never raises
+its voice; it just keeps the evidence chilled, and the tally exact.
 """
 
 import os

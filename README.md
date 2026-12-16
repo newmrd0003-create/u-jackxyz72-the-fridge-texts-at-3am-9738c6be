@@ -8,7 +8,8 @@ An entry for the make.fun bounty "The Fridge Texts at 3AM": one short line,
 the text message a fridge would send its owner at 3am. The line is dry,
 slightly needy, and oddly observant — a specific object, a quietly tallied
 number, and a closing clause that bills the owner's dignity instead of
-explaining the joke:
+explaining the joke. The fridge never raises its voice; it keeps
+the evidence chilled and the tally exact:
 
 > 3am. I counted four teeth marks in the butter. Don't worry, I keep secrets cold.
 
